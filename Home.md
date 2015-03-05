@@ -1,4 +1,4 @@
-![Logo ILP9](https://github.com/paracamplus/ilp9/blob/master/Logo/ilp-logo.pdf)
+![Logo ILP9](https://github.com/paracamplus/ilp9/blob/master/Logo/ilp-logo.png)
 
 Welcome to the ILP9 wiki!
 
