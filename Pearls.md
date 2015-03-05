@@ -9,6 +9,7 @@ Under this pompeous title are listed places using rare features of Java or C.
 - Java8 anonymous functions
 - Java7 covariance on methods
 - Java8 use of `map` on streams
+- Java4 inner static class
 
 _List to be completed..._
 
