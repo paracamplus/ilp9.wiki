@@ -10,7 +10,7 @@ Download your code from your repository with
 git clone https://github.com/someone/myilp9.git
 ```
 
-See [the installation page](https://github.com/paracamplus/ilp9/wiki/Installation#starting-eclipse), section "Starting Eclipse" to know more about how to create your Eclipse project.
+See [how to start Eclipse](https://github.com/paracamplus/ilp9/wiki/Installation#starting-eclipse), to create your Eclipse project and check that all tests are successful.
 
 ## Fixing upstream ##
 
