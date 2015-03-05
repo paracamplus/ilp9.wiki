@@ -33,6 +33,6 @@ Check now that the code is running smoothly. In the `Package explorer`, unfold t
 
 Troubles
 --------
-Eclipse must be set to use a Java8 compiler and associated runtime. Open Project, Properties, Java Compiler and select 1.8. Make sure that you have a compatible JRE and configure if not.
+Eclipse must be set to use a Java8 compiler and associated runtime. Open Project, Properties, Java Compiler and select 1.8. Make sure that you have a compatible JRE1.8 and configure if not.
 
 
