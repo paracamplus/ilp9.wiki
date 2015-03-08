@@ -4,7 +4,7 @@ This page tells how a MOOC learner may have his/her code reviewed. This requires
 
 Sign up with GitHub or GitLab (say Git*). We suppose that your login is `someone`. Create your own repository (say `myilp9`) and import the original `paracamplus/ilp9` repository into your new repository which is probably named `someone/myilp9`. What you now have is a Git* hosted clone of the original repository:
 
-![sketch1](todbedone)
+![sketch1](https://github.com/paracamplus/ilp9.wiki/blob/master/Images/sketch1.png)
 
 You may open your Git* repository to friends and give them various rights to read or write or commit, etc. The Git* repository acts as a remote store shared with your friends.
 
@@ -16,15 +16,24 @@ git clone https://github.com/someone/myilp9.git
 
 What you now have is:
 
-![sketch2](todbedone)
+![sketch2](https://github.com/paracamplus/ilp9.wiki/blob/master/Images/sketch2.png)
 
-See [how to start Eclipse](https://github.com/paracamplus/ilp9/wiki/Installation#starting-eclipse), to create your Eclipse project and check that all tests are successful. After modifying your local cloned copy, you may preserve it by storing it to your Git* repository. This also allows you to share with your result with your friends. Preserve your local repository with:
+See [how to start Eclipse](https://github.com/paracamplus/ilp9/wiki/Installation#starting-eclipse), to create your Eclipse project and check that all tests are successful. After modifying your local cloned copy, you may preserve it by storing it to your Git* repository. Preserve your local repository with:
 
 ```bash
 git add _...all the files you created..._
 git commit
 git push
 ```
+This also allows you to share with your result with your friends who may
+get your changes with:
+
+```bash
+git pull
+```
+
+![sketch3](https://github.com/paracamplus/ilp9.wiki/blob/master/Images/sketch3.png)
+
 
 ## Fixing upstream ##
 
@@ -44,6 +53,7 @@ git merge upstream/master
 
 The first command fetches the new stuff from the original repository to your local cloned repository, the second command tries to merge your local changes with the freshly remotely fetched changes. This merge should be done with intense care. Once done, you may save the result by pushing it to your Git* repository. Saving the result allows you to share it with your friends, maintain the history of your work allowing you to return to a previous stage and recover your work should your computer be stolen!
 
+![sketch4](https://github.com/paracamplus/ilp9.wiki/blob/master/Images/sketch4.png)
 
 ## Contributing ##
 
