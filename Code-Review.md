@@ -4,7 +4,7 @@ This page tells how a MOOC learner may have his/her code reviewed. This requires
 
 Sign up with GitHub or GitLab (say Git*). We suppose that your login is `someone`. Create your own repository (say `myilp9`) and import the original `paracamplus/ilp9` repository into your new repository which is probably named `someone/myilp9`. What you now have is a Git* hosted clone of the original repository:
 
-![sketch1](https://github.com/paracamplus/ilp9.wiki/blob/master/Images/sketch1.png)
+![sketch1](https://raw.githubusercontent.com/wiki/paracamplus/ilp9/Images/sketch1.png)
 
 You may open your Git* repository to friends and give them various rights to read or write or commit, etc. The Git* repository acts as a remote store shared with your friends.
 
@@ -16,7 +16,7 @@ git clone https://github.com/someone/myilp9.git
 
 What you now have is:
 
-![sketch2](https://github.com/paracamplus/ilp9.wiki/blob/master/Images/sketch2.png)
+![sketch2](https://raw.githubusercontent.com/wiki/paracamplus/ilp9/Images/sketch2.png)
 
 See [how to start Eclipse](https://github.com/paracamplus/ilp9/wiki/Installation#starting-eclipse), to create your Eclipse project and check that all tests are successful. After modifying your local cloned copy, you may preserve it by storing it to your Git* repository. Preserve your local repository with:
 
@@ -32,7 +32,7 @@ get your changes with:
 git pull
 ```
 
-![sketch3](https://github.com/paracamplus/ilp9.wiki/blob/master/Images/sketch3.png)
+![sketch3](https://raw.githubusercontent.com/wiki/paracamplus/ilp9/Images/sketch3.png)
 
 
 ## Fixing upstream ##
