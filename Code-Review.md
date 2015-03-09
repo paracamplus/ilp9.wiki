@@ -53,7 +53,7 @@ git merge upstream/master
 
 The first command fetches the new stuff from the original repository to your local cloned repository, the second command tries to merge your local changes with the freshly remotely fetched changes. This merge should be done with intense care. Once done, you may save the result by pushing it to your Git\* repository. Saving the result allows you to share it with your friends, maintain the history of your work allowing you to return to a previous stage and recover your work should your computer be stolen!
 
-![sketch4](https://github.com/paracamplus/ilp9.wiki/blob/master/Images/sketch4.png)
+![sketch4](https://raw.githubusercontent.com/wiki/paracamplus/ilp9/Images/sketch4.png)
 
 ## Contributing ##
 
