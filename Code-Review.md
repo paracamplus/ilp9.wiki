@@ -2,7 +2,7 @@ This page tells how a MOOC learner may have his/her code reviewed. This requires
 
 ## Download code ##
 
-Sign up with GitHub or GitLab (say Git\*). We suppose that your login is `someone`. Create your own repository (say `myilp9`) and import the original `paracamplus/ilp9` repository into your new repository which is probably named `someone/myilp9`. What you now have is a Git\* hosted clone of the original repository:
+Sign up with GitHub or GitLab (say Git\*). We suppose that your login is `someone`. Create your own repository (say `myilp9q3.4` when you are working on assignment 3.4 (it is simpler to have one repository per assignment)) and import the original `paracamplus/ilp9` repository into your new repository which is probably named `someone/myilp9q3.4`. What you now have is a Git\* hosted clone of the original repository:
 
 ![sketch1](https://raw.githubusercontent.com/wiki/paracamplus/ilp9/Images/sketch1.png)
 
@@ -11,7 +11,7 @@ You may open your Git\* repository to friends and give them various rights to re
 Download the code on your local machine from your Git\* (GitHub or GitLab) hosted repository with 
 
 ```bash
-git clone https://github.com/someone/myilp9.git
+git clone https://github.com/someone/myilp9q3.4.git
 ```
 
 What you now have is:
@@ -64,5 +64,5 @@ When you are done with your assignment, commit your changes locally then push th
 
 ## Reviewing other contributions ##
 
-To be done...
+To be done when I know how to do it conveniently... Any ideas ?
 
