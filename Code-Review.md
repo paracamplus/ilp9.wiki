@@ -73,7 +73,7 @@ When you are done with your assignment, commit your changes locally then push th
 
 ## Reviewing other contributions ##
 
-When your pull request is registered on GitHub, you receive a mail saying that `you can view, comment on, or merge this pull request online at` followed by an URL looking like (the last number `3` is an example):
+When your pull request is registered on Git\*, you receive a mail saying that `you can view, comment on, or merge this pull request online at` followed by an URL looking like (the last number `3` is an example):
 
 ```url
 https://github.com/paracamplus/ilp9/pull/3
