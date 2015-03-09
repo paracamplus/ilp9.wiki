@@ -6,7 +6,7 @@ Sign up with GitHub or GitLab (say Git\*). We suppose that your login is `someon
 
 ![sketch1](https://raw.githubusercontent.com/wiki/paracamplus/ilp9/Images/sketch1.png)
 
-You may open your Git\* repository to friends and give them various rights to read or write or commit, etc. The Git\* repository acts as a remote store shared with your friends.
+You may open your Git\* repository to friends and give them various rights to read or write or commit, etc. The Git\* repository acts as a remote store shared with your friends. The Git\* repository is accessible through the `git` command or via a browser.
 
 Download the code on your local machine from your Git\* (GitHub or GitLab) hosted repository with 
 
@@ -25,6 +25,7 @@ git add _...all the files you created..._
 git commit
 git push
 ```
+
 This also allows you to share your result with your friends who may
 get your changes with:
 
@@ -37,28 +38,31 @@ git pull
 
 ## Fixing upstream ##
 
-```
+On your computer, link your local cloned repository to the original one.
+
+```bash
 git remote add upstream https://github.com/paracamplus/ilp9.git
 git remote -v
 ```
 
-This will link your local cloned repository to the original one. The second command checks the result of the first command. The interest is that you may compare your local cloned repository with the original one.
+The second command checks the result of the first command. The interest is that you may now compare your own local cloned repository with the original one.
 
-Now, to refresh you local cloned repository whenever the original one evolves, you just have to run:
+Now, to refresh your local cloned repository whenever the original one evolves, you just have to run:
 
 ```bash
 git fetch upstream
 git merge upstream/master
 ```
 
-The first command fetches the new stuff from the original repository to your local cloned repository, the second command tries to merge your local changes with the freshly remotely fetched changes. This merge should be done with intense care. Once done, you may save the result by pushing it to your Git\* repository. Saving the result allows you to share it with your friends, maintain the history of your work allowing you to return to a previous stage and recover your work should your computer be stolen!
+The first command fetches the new stuff from the original repository to your local cloned repository, the second command tries to merge your local changes with the freshly remotely fetched changes. This merge should be done with intense care. But once done, save the result by pushing it to your Git\* repository. Saving the result allows you to share it with your friends, maintain the history of your work allowing you to backtrack to a previous stage and recover your work should your computer be stolen!
 
 ![sketch4](https://raw.githubusercontent.com/wiki/paracamplus/ilp9/Images/sketch4.png)
 
 ## Contributing ##
 
-When you are done with your assignment, commit your changes locally and push them on your Git\* hosted repository. Let your friends review your work and when you are happy with the result, create a _pull or merge request_ that is, a request saying that you want to push to the original repository your magnificent solution to the assignement. This request is prepared by your Git\* when comparing the original repository with your Git\* hosted repository and sent to the original repository. The owner of the original repository will see that pending request and process it.
+When you are done with your assignment, commit your changes locally then push them on your Git\* hosted repository. Let your friends review your work and when you are happy with the result, create a _pull or merge request_ that is, a request saying that you want to push to the original repository your magnificent solution to the assignement. This request is prepared by your Git\* when comparing the original repository with your Git\* hosted repository and sent to the original repository. The owner of the original repository will see that pending request and process it.
 
 ## Reviewing other contributions ##
 
+To be done...
 
