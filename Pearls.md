@@ -10,6 +10,7 @@ Under this pompeous title are listed places using rare features of Java or C.
 - Java7 covariance on methods
 - Java8 use of `map` on streams
 - Java4 inner static class
+- Java5 genericity
 - Java8 default methods in interfaces
 
 _List to be completed..._
