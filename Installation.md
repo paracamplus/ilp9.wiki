@@ -3,6 +3,8 @@ To install the code on a Un*x machine, there is more than one way.
 Using `git`
 -----------
 
+Refresh your knowledge of Git with that [cheat sheet](http://www.cheat-sheets.org/saved-copy/git-cheat-sheet.pdf)
+
 Download files with
 ```sh
 git clone https://github.com/paracamplus/ilp9.git
