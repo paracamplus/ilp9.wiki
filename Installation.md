@@ -1,4 +1,4 @@
-To install the code on a Un*x machine, there is more than one way.
+To install the code on a Un*x machine (Linux, MacOSX), there is more than one way. If you want to attend the MOOC, it is better to follow the instructions of [Code Review](https://github.com/paracamplus/ilp9/wiki/Code-Review).
 
 Using `git`
 -----------
