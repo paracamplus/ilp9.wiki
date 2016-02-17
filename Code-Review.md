@@ -67,9 +67,9 @@ git branch q3.4-someone
 git checkout q3.4-someone
 ```
 
-The first command creates the branch dedicated to your work on the assignment named `q3.4` followed by your name (so other people may find your branche more easily), the second command switches your current local repository to that branch. Note that you can list the existing branches with `git branch`. 
+The first command creates the branch dedicated to your work on the assignment named `q3.4` followed by your name (so other people may find your branch more easily), the second command switches your current local repository to that branch. Note that you can list the existing branches with `git branch`. 
 
-When you are done with your assignment, commit your changes locally then push them on your Git\* hosted repository. Let your friends review your work and when you are happy with the result, create a _pull or merge request_ that is, a request saying that you want to push to the original repository your magnificent solution to the assignement. This request is prepared by your Git\* when comparing the original repository with your Git\* hosted repository and sent to the original repository. The owner of the original repository will see that pending request and process it. The comparison needed to prepare the merge request should probably be between the base master `paracamplus/ilp9` and branch `master` and your head fork `someone/ilp9`, compare `q3.4-someone`. 
+When you are done with your assignment, commit your changes locally then push them on your Git\* hosted repository. Let your friends review your work and when you are happy with the result, create a _pull or merge request_ that is, a request saying that you want to push to the original repository your magnificent solution to the assignment. This request is prepared by your Git\* when comparing the original repository with your Git\* hosted repository and sent to the original repository. The owner of the original repository will see that pending request and process it. The comparison needed to prepare the merge request should probably be between the base master `paracamplus/ilp9` and branch `master` and your head fork `someone/ilp9`, compare `q3.4-someone`. 
 
 ## Reviewing other contributions ##
 
