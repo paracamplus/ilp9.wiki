@@ -1,4 +1,12 @@
-To install the code on a Un*x machine (Linux, MacOSX), there is more than one way. If you want to attend the MOOC, it is better to follow the instructions of [Code Review](https://github.com/paracamplus/ilp9/wiki/Code-Review).
+To install the code on a Un*x machine (Linux, MacOSX), there is more than one way. Special care should be taken on Windows XP. In any case, you must install [Java 8](https://www.java.com/fr/download/) and [Eclipse](http://www.eclipse.org/downloads/) (IDE for Java developpers). 
+
+On Windows XP
+-------------
+
+You must install [Cygwin](http://cygwin.com/setup.exe) to get the Un*x utilities recompiled for Windows. 
+To the default bundle proposed by Cygwin, you must add (from the Development section): `git`, `gcc` and `make`. 
+
+Don't forget to add to your PATH variable the `c:\cygwin\bin` directory (see [how to do it](http://java.com/en/download/help/path.xml)) containing these utilities.
 
 Using `git`
 -----------
@@ -20,7 +28,7 @@ From the [page](http://paracamplus.github.io/ilp9) download the [zipball](https:
 tar xzf paracamplus-ilp9-*.tar.gz
 unzip paracamplus-ilp9-*.zip
 ```
-This will create a directory looking like `paracamplus-ilp9-94a7f44`, you may rename it `ilp9` with
+This will create a directory looking like `paracamplus-ilp9-94a7f44`, you must rename it `ilp9` with
 
 ```sh
 mv paracamplus-ilp9-* ilp9
@@ -36,5 +44,4 @@ Check now that the code is running smoothly. In the `Package explorer`, unfold t
 Troubles
 --------
 Eclipse must be set to use a Java8 compiler and associated runtime. Open Project, Properties, Java Compiler and select 1.8. Make sure that you have a compatible JRE1.8 and configure if not.
-
 
