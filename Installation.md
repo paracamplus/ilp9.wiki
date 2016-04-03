@@ -6,7 +6,10 @@ On Windows XP
 You must install [Cygwin](http://cygwin.com/setup.exe) to get the Un*x utilities recompiled for Windows. 
 To the default bundle proposed by Cygwin, you must add (from the Development section): `git`, `gcc` and `make`. 
 
-Don't forget to add to your PATH variable the `c:\cygwin\bin` directory (see [how to do it](http://java.com/en/download/help/path.xml)) containing these utilities.
+Don't forget to add to your PATH variable the `c:\cygwin\bin` folder (see [how to do it](http://java.com/en/download/help/path.xml)) containing these utilities.
+
+Unfortunately, if the name of the folder where you install Eclipse contains spaces, you will not be able to
+recompile Boehm's GC (Garbage Collector). Fortunately, the test suite does not require its presence.
 
 Using `git`
 -----------
